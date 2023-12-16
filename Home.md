@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://www.bing.com/images/create/a-logo-with-the-letters-cp-in-a-style-that-suggest/1-657df1c81cd8403da94595349558ad84?id=Dbs9RLmHwhltK4xUK%2feKcg%3d%3d&view=detailv2&idpp=genimg&idpbck=1&form=BICREC" alt="CipherProbe Logo" width="100px">
+  <img src="https://asset-cache.spyscape.com/5c0e9889898796ef30e9d756/63175a06edd9229805f1b0bc_Cipher%20.jpg" alt="CipherProbe Logo" ">
 </div>
 
 # CipherProbe Wiki
