@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://example.com/cipherprobe-logo.png" alt="CipherProbe Logo" width="200px">
+  <img src="https://drive.google.com/file/d/1aUqO9MHZ-PLZwHFKwWZ-GRPQ7X0TTBsa/view?usp=drive_link" alt="CipherProbe Logo" width="200px">
 </div>
 
 # CipherProbe Wiki
